@@ -13,7 +13,7 @@ export default function EbooksSection() {
       title: "PYTHON Essencial",
       subtitle: "50 Exercícios Práticos do Zero ao Intermediário",
       description:
-        "Aprenda Python de forma prática com 50 exercícios cuidadosamente elaborados, desde conceitos básicos até projetos reais como calculadora de IMC e gerador de senhas.",
+        "Aprenda Python de forma prática com 50 exercícios cuidadosamente elaborados, desde conceitos básicos até projetos reais.",
       price: "R$ 37,00",
       originalPrice: "R$ 97,00",
       image: "/images/capa-python.png",
@@ -26,7 +26,7 @@ export default function EbooksSection() {
       title: "Descomplicando NMAP",
       subtitle: "Pentest e Segurança de Redes",
       description:
-        "Em breve: E-book completo sobre NMAP, técnicas de pentest, análise de vulnerabilidades e segurança de redes. Cadastre-se para ser notificado do lançamento.",
+        "Em breve: E-book completo sobre NMAP, técnicas de pentest, análise de vulnerabilidades e segurança de redes.",
       price: "R$ 42,00",
       originalPrice: "R$ 112,00",
       available: false,
@@ -38,7 +38,7 @@ export default function EbooksSection() {
       title: "Java Essencial",
       subtitle: "Programação Orientada a Objetos",
       description:
-        "Em breve: Domine Java desde o básico até conceitos avançados de POO, Spring Framework e desenvolvimento de aplicações enterprise.",
+        "Em breve: Domine Java desde o básico até conceitos avançados de POO, Spring Framework e desenvolvimento de aplicações.",
       price: "R$ 45,00",
       originalPrice: "R$ 125,00",
       available: false,
